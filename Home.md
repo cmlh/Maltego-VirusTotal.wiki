@@ -1,25 +1,46 @@
-# Maltego Transform
-## Supported VirusTotal Private API v2.0 Endpoints
+# Maltego Integration
+## VirusTotal API v2.0 Endpoints
+### Public API
+
+All VirusTotal Public API v2 endpoints are supported that are applicable to Maltego Entities and includes the following:
+
+1. [Retrieving URL scan reports](https://www.virustotal.com/en/documentation/public-api/#getting-url-scans)
+
+1. [Retrieving IP address reports](https://www.virustotal.com/en/documentation/public-api/#getting-ip-reports)
+
+1. [Retrieving domain reports](https://www.virustotal.com/en/documentation/public-api/#getting-domain-reports)
+
+### Private API
+
 All VirusTotal Private API v2 endpoints are supported that are applicable to Maltego Entities and includes the following:
 
 1. [Retrieving URL scan reports](https://www.virustotal.com/en/documentation/private-api/#url-report)
 
 1. [Retrieving IP address reports](https://www.virustotal.com/en/documentation/private-api/#ip-report)
 
-1. [Retrieving domain reports](https://www.virustotal.com/en/documentation/private-api/#domain-report).
+1. [Retrieving domain reports](https://www.virustotal.com/en/documentation/private-api/#domain-report)
 
-## Maltego Configuration File
+## Maltego Configuration
+### Maltego Configuration File
 The Maltego Configuration File is available on GitHub as [`Maltego-Configuration-VirusTotal.mtz`](https://raw.githubusercontent.com/cmlh/Maltego-VirusTotal/master/Maltego-Configuration-VirusTotal.mtz).
 
 ### Maltego Transform Seed
 The Maltego Transform Seed is hosted at [`https://cetas.paterva.com/TDS/runner/showseed/VirusTotal`](https://cetas.paterva.com/TDS/runner/showseed/VirusTotal).
 
 ### Maltego Transforms
+#### Private API
 All VirusTotal Private API v2.0 endpoints are supported that are applicable to Maltego Entities and include the following:
 
 1. From "_URL_" `maltego.URL` To [`VirusTotal Private API v2.0`](https://www.virustotal.com/en/documentation/private-api/#url-report)
 1. From "_IPv4 Address_" `maltego.IPv4Address` To [`VirusTotal Private API v2.0`](https://www.virustotal.com/en/documentation/private-api/#ip-report)
 1. From "_Domain_" `maltego.Domain` To [`VirusTotal Private API v2.0`](https://www.virustotal.com/en/documentation/private-api/#domain-report)
 
-#### Maltego Entity Display Information
-[`VirusTotal Permalink(s)`](https://www.virustotal.com/en/documentation/private-api/) are inserted into each "_URL_" `maltego.URL` entity.
+#### Public API
+All VirusTotal Public API v2.0 endpoints are supported that are applicable to Maltego Entities and include the following:
+
+1. From "_URL_" `maltego.URL` To [`VirusTotal Private API v2.0`](https://www.virustotal.com/en/documentation/public-api/#getting-url-scans)
+1. From "_IPv4 Address_" `maltego.IPv4Address` To [`VirusTotal Private API v2.0`](https://www.virustotal.com/en/documentation/public-api/#getting-ip-reports)
+1. From "_Domain_" `maltego.Domain` To [`VirusTotal Private API v2.0`](https://www.virustotal.com/en/documentation/public-api/#getting-domain-reports)
+
+## Maltego Entity Display Information
+[`VirusTotal Permalink(s)`](https://www.virustotal.com/en/documentation/) are inserted into each "_URL_" `maltego.URL` and "_Hash_" `maltego.Hash` entity.
