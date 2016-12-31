@@ -46,4 +46,4 @@ All VirusTotal Private API v2.0 endpoints are supported that are applicable to M
 ## Maltego Entity Display Information
 [`VirusTotal Permalink(s)`](https://www.virustotal.com/en/documentation/) are inserted into each "_URL_" `maltego.URL` and "_Hash_" `maltego.Hash` entity.
 
-The URL from the `[scans][detail][value]` JSON field of the `URL Report` [Public](https://www.virustotal.com/en/documentation/public-api/#getting-url-scans) and [Private](https://www.virustotal.com/en/documentation/private-api/#url-report) VirusTotal API v2 endpoints is inserted into each "_Phrase_" `maltego.Phrase` entity.
+The URL from the `[scans][detail][value]` JSON field of both `URL Report` [Public](https://www.virustotal.com/en/documentation/public-api/#getting-url-scans) and [Private](https://www.virustotal.com/en/documentation/private-api/#url-report) VirusTotal API v2 endpoints is inserted into each "_Phrase_" `maltego.Phrase` entity.
