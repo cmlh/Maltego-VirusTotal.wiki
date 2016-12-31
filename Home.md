@@ -14,11 +14,11 @@ All VirusTotal Public API v2 endpoints are supported that are applicable to Malt
 
 All VirusTotal Private API v2 endpoints are supported that are applicable to Maltego Entities and includes the following:
 
-1. [Retrieving URL scan reports](https://www.virustotal.com/en/documentation/private-api/#url-report) with the parameters set as `?scan=1&allinfo=1`
+1. [Get the scan results for a given URL](https://www.virustotal.com/en/documentation/private-api/#url-report) with the parameters set as `?scan=1&allinfo=1`
 
-1. [Retrieving IP address reports](https://www.virustotal.com/en/documentation/private-api/#ip-report)
+1. [Get information about a given IP address](https://www.virustotal.com/en/documentation/private-api/#ip-report)
 
-1. [Retrieving domain reports](https://www.virustotal.com/en/documentation/private-api/#domain-report)
+1. [Get information about a given domain](https://www.virustotal.com/en/documentation/private-api/#domain-report)
 
 ## Maltego Configuration
 ### Maltego Configuration File
