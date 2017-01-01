@@ -58,13 +58,12 @@ The Bookmark of "_Phrase_" `maltego.Phrase` entity is `Red` if the `[scans][deta
 ### Note
 #### Domain Report
 
-The Note of "_URL_" `maltego.URL` entity is the `[scandate]`, `[postive]` and `[total]` values of either the `Domain Report` [Public](https://www.virustotal.com/en/documentation/public-api/#getting-domain-reports) and [Private](https://www.virustotal.com/en/documentation/private-api/#domain-report) VirusTotal API v2 endpoints.
+The Note of "_URL_" `maltego.URL` entity is the `[scandate]`, `[postive]` and `[total]` values of either the `URL Report` [Public](https://www.virustotal.com/en/documentation/public-api/#getting-domain-reports) and [Private](https://www.virustotal.com/en/documentation/private-api/#domain-report) VirusTotal API v2 endpoints.
 
-The `[scandate]`, `[postive]` and `[total]` values are User Interface Messages (UIMessage) of either the `URL Report` [Public](https://www.virustotal.com/en/documentation/public-api/#getting-url-scans) and [Private](https://www.virustotal.com/en/documentation/private-api/#url-report) VirusTotal API v2 endpoints to avoid duplication in the Note of each Maltego Entity.
+The User Interface Message (UIMessage) is the `[scandate]`, `[postive]` and `[total]` values of either the `Domain Report` [Public](https://www.virustotal.com/en/documentation/public-api/#getting-domain-reports) and [Private](https://www.virustotal.com/en/documentation/private-api/#domain-report) VirusTotal API v2 endpoints to avoid duplication in the Note of each Maltego Entity.
 
 ### User Interface Message (UIMessage)
 #### URL Report
 
-The User Interface Message (UIMessage) is the `[scandate]`, `[postive]` and `[total]` values of either the `URL Report` [Public](https://www.virustotal.com/en/documentation/public-api/#getting-url-scans) and [Private](https://www.virustotal.com/en/documentation/private-api/#url-report) VirusTotal API v2 endpoints.
-
+The User Interface Message (UIMessage) is the `[scandate]`, `[postive]` and `[total]` values of either the `Domain Report` [Public](https://www.virustotal.com/en/documentation/public-api/#getting-domain-reports) and [Private](https://www.virustotal.com/en/documentation/private-api/#domain-report) VirusTotal API v2 endpoints.
 
