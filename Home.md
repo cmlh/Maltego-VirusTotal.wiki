@@ -50,4 +50,6 @@ All VirusTotal Private API v2.0 endpoints are supported that are applicable to M
 The URL from the `[scans][detail][value]` JSON field of both `URL Report` [Public](https://www.virustotal.com/en/documentation/public-api/#getting-url-scans) and [Private](https://www.virustotal.com/en/documentation/private-api/#url-report) VirusTotal API v2 endpoints is inserted into each "_Phrase_" `maltego.Phrase` entity.
 
 ### Bookmark
-The Bookmark of "_Phrase_" `maltego.Phrase` entity is `Green` if the `[scans][detail][detected]` value is `False`.  Otherwise the Bookmark is set to `Red` as `detected` is `True`.
+The Bookmark of "_Phrase_" `maltego.Phrase` entity is `Green` if the `[scans][detail][detected]` value is `False` of either the `URL Report` [Public](https://www.virustotal.com/en/documentation/public-api/#getting-url-scans) and [Private](https://www.virustotal.com/en/documentation/private-api/#url-report) VirusTotal API v2 endpoints. 
+
+The Bookmark of "_Phrase_" `maltego.Phrase` entity is `Red` if the `[scans][detail][detected]` value is `True` of either the `URL Report` [Public](https://www.virustotal.com/en/documentation/public-api/#getting-url-scans) and [Private](https://www.virustotal.com/en/documentation/private-api/#url-report) VirusTotal API v2 endpoints.
